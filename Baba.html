@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Baba ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:black;
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+/* Background Glow */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+  radial-gradient(circle at top,
+  rgba(255,255,255,0.08),
+  transparent 60%);
+  z-index:-1;
+}
+
+/* ❤️ NAVIGATION */
+/* ❤️ ULTRA PREMIUM NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:22px;
+
+  padding:25px 18px;
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  background:rgba(0,0,0,0.82);
+  backdrop-filter:blur(25px);
+}
+
+/* BUTTON STYLE */
+.nav-btn{
+
+  border:none;
+  cursor:pointer;
+
+  color:white;
+
+  font-size:32px;
+  font-weight:800;
+
+  padding:24px 42px;
+
+  border-radius:999px;
+
+  background:
+  linear-gradient(
+  145deg,
+  rgba(255,255,255,0.12),
+  rgba(255,255,255,0.05)
+  );
+
+  border:3px solid
+  rgba(255,105,180,0.6);
+
+  box-shadow:
+  0 0 25px rgba(255,77,109,0.25),
+  inset 0 0 12px rgba(255,255,255,0.08);
+
+  transition:.35s ease;
+
+  min-width:270px;
+}
+
+/* HOVER */
+.nav-btn:hover{
+  transform:scale(1.08);
+
+  border-color:#ff4d6d;
+
+  box-shadow:
+  0 0 35px rgba(255,77,109,0.5);
+}
+
+/* subtle pulse */
+@keyframes glowPulse{
+  0%{
+    box-shadow:
+    0 0 15px rgba(255,77,109,0.18);
+  }
+
+  50%{
+    box-shadow:
+    0 0 28px rgba(255,77,109,0.35);
+  }
+
+  100%{
+    box-shadow:
+    0 0 15px rgba(255,77,109,0.18);
+  }
+}
+
+.nav-btn{
+  animation:glowPulse 3s infinite;
+}
+
+/* 📱 MOBILE VERSION */
+@media(max-width:768px){
+
+  nav{
+    gap:18px;
+    padding:22px 14px;
+  }
+
+  .nav-btn{
+
+    width:100%;
+    max-width:420px;
+
+    font-size:30px;
+
+    padding:26px 24px;
+
+    border-radius:40px;
+  }
+}
+nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:22px;
+
+  padding:25px 18px;
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  background:rgba(0,0,0,0.82);
+  backdrop-filter:blur(25px);
+}
+
+/* BUTTON STYLE */
+.nav-btn{
+
+  border:none;
+  cursor:pointer;
+
+  color:white;
+
+  font-size:32px;
+  font-weight:800;
+
+  padding:24px 42px;
+
+  border-radius:999px;
+
+  background:
+  linear-gradient(
+  145deg,
+  rgba(255,255,255,0.12),
+  rgba(255,255,255,0.05)
+  );
+
+  border:3px solid
+  rgba(255,105,180,0.6);
+
+  box-shadow:
+  0 0 25px rgba(255,77,109,0.25),
+  inset 0 0 12px rgba(255,255,255,0.08);
+
+  transition:.35s ease;
+
+  min-width:270px;
+}
+
+/* HOVER */
+.nav-btn:hover{
+  transform:scale(1.08);
+
+  border-color:#ff4d6d;
+
+  box-shadow:
+  0 0 35px rgba(255,77,109,0.5);
+}
+
+/* subtle pulse */
+@keyframes glowPulse{
+  0%{
+    box-shadow:
+    0 0 15px rgba(255,77,109,0.18);
+  }
+
+  50%{
+    box-shadow:
+    0 0 28px rgba(255,77,109,0.35);
+  }
+
+  100%{
+    box-shadow:
+    0 0 15px rgba(255,77,109,0.18);
+  }
+}
+
+.nav-btn{
+  animation:glowPulse 3s infinite;
+}
+
+/* 📱 MOBILE VERSION */
+@media(max-width:768px){
+
+  nav{
+    gap:18px;
+    padding:22px 14px;
+  }
+
+  .nav-btn{
+
+    width:100%;
+    max-width:420px;
+
+    font-size:30px;
+
+    padding:26px 24px;
+
+    border-radius:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<button class="nav-btn" onclick="showPage('home')">
+❤️ घर
+</button>
+
+<button class="nav-btn" onclick="showPage('story')">
+💌 कथा
+</button>
+
+<button class="nav-btn" onclick="showPage('memory')">
+📸 स्मृतिहरू
+</button>
+
+</nav>
+
+<audio id="music" loop preload="auto">
+  <source src="Baar Baar Din Ye Aaye Happy Birthday To You Farz 320 Kbps.mp3" type="audio/mp3">
+</audio>
+
+<!-- HOME -->
+<section id="home" class="active">
+
+<h1>🎁 जन्मदिनको शुभकामना बाबा</h1>
+
+<h2>मेरो मनबाट दिएको एउटा सानो उपहार ❤️</h2>
+
+<div class="card">
+
+<p>
+यो वेबसाइट केवल एउटा डिजाइन होइन,  
+यो तपाईंप्रतिको मेरो माया, सम्मान र कृतज्ञता हो ❤️
+</p>
+
+<button onclick="toggleMusic()" id="musicBtn">
+▶ संगीत सुरु गर्नुहोस्
+</button>
+
+<p id="status">🎵 Music: Paused</p>
+
+<div class="wave">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+</div>
+
+</section>
+
+<!-- STORY -->
+<section id="story">
+
+<h1>💌 मेरो प्यारो बाबा</h1>
+
+<div class="card">
+
+<div>
+
+बाबा,<br><br>
+
+आज तपाईंको जन्मदिन मात्र होइन, यो मेरो लागि तपाईंलाई धन्यवाद भन्ने एउटा विशेष दिन हो।<br><br>
+
+तपाईं मेरो जीवनको पहिलो नायक हुनुहुन्छ। तपाईंले मलाई कहिल्यै ठूलो शब्दले होइन, आफ्नो कर्म, माया र संघर्षले जीवन सिकाउनुभयो।<br><br>
+
+तपाईंले आफ्नो खुसीभन्दा पहिले मेरो खुसी रोज्नुभयो। आफ्नो सपना थाती राखेर मेरो भविष्य बनाउनुभयो।<br><br>
+
+म सानो हुँदा मैले तपाईंको मेहनत र थकान बुझिनँ, तर आज बुझ्छु — तपाईंले मेरो लागि कति धेरै त्याग गर्नुभयो।<br><br>
+
+जब म कमजोर हुन्छु, तपाईं मेरो शक्ति बन्नुहुन्छ। जब म अन्योलमा पर्छु, तपाईं मेरो मार्गदर्शक बन्नुहुन्छ।<br><br>
+
+म तपाईंलाई सधैं गर्व हुने छोरा बन्न चाहन्छु। तपाईंले गरेको प्रत्येक संघर्षको मूल्य म एक दिन अवश्य फर्काउनेछु।<br><br>
+
+तपाईं केवल मेरो बाबा होइन, मेरो प्रेरणा, मेरो संसार, र मेरो सबैभन्दा ठूलो शक्ति हुनुहुन्छ ❤️<br><br>
+
+जन्मदिनको धेरै धेरै शुभकामना बाबा 🎉<br><br>
+
+म तपाईंलाई सधैं माया गर्छु ❤️
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MEMORY -->
+<section id="memory">
+
+<h1>📸 सुन्दर यादहरू</h1>
+
+<div class="card">
+
+<div class="gallery">
+<img src="4.jpeg" alt="">
+<img src="m.jpeg" alt="">
+<img src="m2.jpeg" alt="">
+<img src="m3.jpeg" alt="">
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+/* =========================
+   PAGE NAVIGATION
+========================= */
+
+function showPage(pageId){
+
+  // Hide all sections
+  const sections =
+  document.querySelectorAll("section");
+
+  sections.forEach(section => {
+    section.style.display = "none";
+  });
+
+  // Show selected section
+  const selectedPage =
+  document.getElementById(pageId);
+
+  if(selectedPage){
+    selectedPage.style.display = "block";
+  }
+}
+
+/* Show HOME page first */
+window.onload = function(){
+  showPage("home");
+};
+
+
+
+/* =========================
+   MUSIC PLAYER
+========================= */
+
+const music =
+document.getElementById("music");
+
+let isPlaying = false;
+
+async function toggleMusic(){
+
+  const btn =
+  document.getElementById("musicBtn");
+
+  const status =
+  document.getElementById("status");
+
+  try{
+
+    // PLAY MUSIC
+    if(!isPlaying){
+
+      music.volume = 0;
+
+      await music.play();
+
+      // Smooth cinematic fade-in
+      let volume = 0;
+
+      const fade = setInterval(()=>{
+
+        if(volume < 0.7){
+
+          volume += 0.05;
+
+          music.volume = volume;
+
+        } else {
+
+          clearInterval(fade);
+        }
+
+      },150);
+
+      isPlaying = true;
+
+      btn.innerHTML =
+      "⏸ संगीत रोक्नुहोस्";
+
+      status.innerHTML =
+      "🎵 Music: Playing ❤️";
+
+
+    } else {
+
+      // PAUSE MUSIC
+      music.pause();
+
+      isPlaying = false;
+
+      btn.innerHTML =
+      "▶ संगीत सुरु गर्नुहोस्";
+
+      status.innerHTML =
+      "🎵 Music: Paused";
+    }
+
+  } catch(error){
+
+    alert(
+      "Please tap again to enable music ❤️"
+    );
+  }
+}
+
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+setInterval(()=>{
+
+  const heart =
+  document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.innerHTML = "❤️";
+
+  // Random horizontal position
+  heart.style.left =
+  Math.random()*100 + "vw";
+
+  heart.style.top =
+  "100vh";
+
+  document.body.appendChild(heart);
+
+  // Remove after animation
+  setTimeout(()=>{
+    heart.remove();
+  },6000);
+
+},350);
+
+</script>
+
+</body>
+</html>
